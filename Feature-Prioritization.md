@@ -58,4 +58,4 @@ If you have other feature requests, please add them to the [Jellyfin FeatHub pag
 
 # Won't have
 
-* Central identity server
+* Central identity/authentication server
